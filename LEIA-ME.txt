@@ -1,0 +1,8 @@
+ATÉ TE ENCONTRAR — EDIÇÃO 12 (arquivos separados)
+
+Extraia o ZIP inteiro na pasta do jogo. Envie index.html, css/, js/ e assets/ mantendo as pastas. Não copie apenas index.html desta versão.
+Abra pelo GitHub Pages. Para evitar cache, acrescente ?v=12a ao endereço.
+Esta é a mesma edição 12 entregue anteriormente, com os recursos extraídos do HTML independente. Não altera a campanha nem as chaves de salvamento.
+O arquivo boot.js inicia o diagnóstico; os demais scripts são carregados em ordem, sem async/defer.
+
+Verificações desta distribuição: todos os caminhos relativos existem; 3 imagens e 13 áudios idênticos aos embutidos; sintaxe de 9 scripts validada com Node.js. A execução por HTTP local e file:// foi bloqueada pelo navegador do ambiente de testes; esta distribuição não foi validada no GitHub ou Safari físico.
